@@ -31,6 +31,17 @@
       "generated_via": "hatch-pet",
       "source_metadata": "assets/characters/mini-derek/manifest.json",
       "notes": "Reusable personal Derek companion packaged as @sprite-creation/mini-derek for app integrations."
+    },
+    {
+      "name": "compass",
+      "display_name": "Compass",
+      "path": "assets/characters/compass/codex-pet/spritesheet.webp",
+      "package": "packages/compass",
+      "category": "character",
+      "status": "approved",
+      "generated_via": "hatch-pet",
+      "source_metadata": "assets/characters/compass/manifest.json",
+      "notes": "Reusable roadway-alignment field engineer companion packaged as @sprite-creation/compass for app integrations."
     }
   ]
 }

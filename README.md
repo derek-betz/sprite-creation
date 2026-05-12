@@ -84,6 +84,7 @@ That template gives each new integration a consistent structure for:
 
 - `packages/troy-ride/`: Troy Ride spritesheet, manifest, and lightweight browser runtime.
 - `packages/mini-derek/`: Mini Derek spritesheet, manifest, and lightweight browser runtime.
+- `packages/compass/`: Compass spritesheet, manifest, and lightweight browser runtime.
 
 Apps should install packages from this repo instead of importing files directly
 from `assets/`. The `assets/` tree is the curated source of truth; `packages/`
