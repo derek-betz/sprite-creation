@@ -21,6 +21,7 @@ Use `sprite-creation` as the **hub** and real product repos as **spokes**.
 - `sprite-creation` owns reusable assets, experiments, animation logic, preview tooling, and integration notes.
 - each product repo owns its real production UI implementation and app-specific wiring.
 - local development should connect to sibling clones of real repos through a local config file, not through git submodules by default.
+- finished reusable characters can be exposed through small packages under `packages/`, while their source files stay under `assets/`.
 
 ## Preferred integration strategy
 
@@ -58,12 +59,14 @@ Good package candidates:
 - animation state machines
 - reusable event adapters
 - asset loading helpers
+- approved character assets with stable manifests
 
 ## Repo boundaries
 
 ### Belongs here
 
 - reusable sprite assets
+- dependency-ready packages for approved reusable sprites
 - asset catalogs and provenance
 - preview/runtime sandbox code
 - integration notes and recipes
@@ -77,6 +80,17 @@ Good package candidates:
 - long-lived production app code that should live with the app
 - git submodules unless there is a strong, explicit reason
 - disposable build output or local-only environment junk
+
+## Package boundary
+
+The repo can contain package folders for approved reusable assets, but those
+packages must stay thin. A package should expose finished sprites, metadata,
+and small runtime helpers only. It should not depend on experimental lab code,
+copy production app UI, or force consumers to adopt this repo's preview tooling.
+
+Apps should consume package exports such as `@sprite-creation/troy-ride` or
+`@sprite-creation/mini-derek` and keep placement, product state mapping, and
+app-specific behavior in the app repo.
 
 ## Anti-drift rules
 

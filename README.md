@@ -14,12 +14,13 @@ The short version:
 - this repo is the **hub** for sprite assets, experiments, runtime tooling, and integration patterns
 - real application repos remain independent and own their production code
 - local app connections should use a local path map, **not submodules by default**
-- the goal is to scale to many connected projects without turning git into a goblin nest
+- the goal is to scale to many connected projects without adding unnecessary git complexity
 
 ## Workspace Layout
 
 - `integrations/`: app-specific animation prototypes and adapters
 - `assets/`: curated reusable source assets and approved exports
+- `packages/`: dependency-ready asset/runtime packages for app repos
 - `catalog/`: asset manifests, provenance, and usage notes
 - `lab/`: experimental sprite ideas, motion studies, and prompt recipes
 - `runtime/`: shared preview sandbox for trying animation ideas quickly
@@ -72,11 +73,24 @@ That template gives each new integration a consistent structure for:
 
 - Keep durable prototypes under `integrations/`, not at the repo root.
 - Keep reusable art in `assets/`.
+- Put reusable app-facing deliverables in `packages/`.
 - Keep exploratory one-offs in `lab/` until they are worth curating.
 - Put provenance and tagging info in `catalog/`.
 - Treat `output/`, browser logs, screenshots, and local installs as disposable.
 - Prefer local path mappings over submodules when connecting to real app repos.
 - Move production-ready integration code into the owning app repo once a concept is proven.
+
+## Reusable Packages
+
+- `packages/troy-ride/`: Troy Ride spritesheet, manifest, and lightweight browser runtime.
+- `packages/mini-derek/`: Mini Derek spritesheet, manifest, and lightweight browser runtime.
+
+Apps should install packages from this repo instead of importing files directly
+from `assets/`. The `assets/` tree is the curated source of truth; `packages/`
+is the stable application contract.
+
+See [`docs/using-reusable-pets-in-apps.md`](docs/using-reusable-pets-in-apps.md)
+for app integration and Codex pet install commands.
 
 ## Cone Guy Notes
 

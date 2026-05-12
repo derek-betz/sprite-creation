@@ -1,0 +1,24 @@
+{
+  "id": "mini-derek",
+  "displayName": "Mini Derek",
+  "description": "A compact muscular chibi version of Derek with dark wavy hair, mustache, goatee, and a confident friendly expression.",
+  "category": "character",
+  "status": "approved",
+  "source": {
+    "kind": "hatch-pet",
+    "createdAt": "2026-05-12",
+    "runDirectory": "C:/Users/derek/Documents/Codex/2026-05-02/can-i-customize-my-pet-in/mini-derek-hatch-run",
+    "codexPetInstall": "C:/Users/derek/.codex/pets/mini-derek"
+  },
+  "files": {
+    "codexPetManifest": "codex-pet/pet.json",
+    "spritesheet": "codex-pet/spritesheet.webp",
+    "contactSheet": "qa/contact-sheet.png",
+    "validation": "qa/validation.json"
+  },
+  "package": {
+    "name": "@sprite-creation/mini-derek",
+    "path": "packages/mini-derek"
+  },
+  "notes": "Mini Derek is the canonical personal Derek companion. Use the package for app integration instead of linking directly to this source asset folder."
+}

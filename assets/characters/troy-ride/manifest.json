@@ -1,0 +1,24 @@
+{
+  "id": "troy-ride",
+  "displayName": "Troy Ride",
+  "description": "A tiny road-construction robot pet with a yellow hard hat.",
+  "category": "character",
+  "status": "approved",
+  "source": {
+    "kind": "hatch-pet",
+    "createdAt": "2026-05-02",
+    "runDirectory": "C:/Users/derek/Documents/Codex/2026-05-02/can-i-customize-my-pet-in/troy-ride-hatch-run",
+    "codexPetInstall": "C:/Users/derek/.codex/pets/troy-ride"
+  },
+  "files": {
+    "codexPetManifest": "codex-pet/pet.json",
+    "spritesheet": "codex-pet/spritesheet.webp",
+    "contactSheet": "qa/contact-sheet.png",
+    "validation": "qa/validation.json"
+  },
+  "package": {
+    "name": "@sprite-creation/troy-ride",
+    "path": "packages/troy-ride"
+  },
+  "notes": "Troy Ride is the canonical road-construction robot companion. Use the package for app integration instead of linking directly to this source asset folder."
+}

@@ -7,6 +7,8 @@ tmp/
 config/projects.local.json
 runtime/node_modules/
 runtime/dist/
+packages/*/node_modules/
+packages/*/dist/
 costest-live-demo/
 integrations/cost-estimate-generator/prototype/node_modules/
 integrations/msg-to-pdf-dropzone/.pytest_cache/

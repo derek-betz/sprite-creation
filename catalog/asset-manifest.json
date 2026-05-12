@@ -9,6 +9,28 @@
       "generated_via": "SpriteCook",
       "source_metadata": "catalog/spritecook-assets.json",
       "notes": "Cone Guy sprite used for the Cost Estimate Generator progress tracker prototype."
+    },
+    {
+      "name": "troy-ride",
+      "display_name": "Troy Ride",
+      "path": "assets/characters/troy-ride/codex-pet/spritesheet.webp",
+      "package": "packages/troy-ride",
+      "category": "character",
+      "status": "approved",
+      "generated_via": "hatch-pet",
+      "source_metadata": "assets/characters/troy-ride/manifest.json",
+      "notes": "Reusable road-construction robot companion packaged as @sprite-creation/troy-ride for app integrations."
+    },
+    {
+      "name": "mini-derek",
+      "display_name": "Mini Derek",
+      "path": "assets/characters/mini-derek/codex-pet/spritesheet.webp",
+      "package": "packages/mini-derek",
+      "category": "character",
+      "status": "approved",
+      "generated_via": "hatch-pet",
+      "source_metadata": "assets/characters/mini-derek/manifest.json",
+      "notes": "Reusable personal Derek companion packaged as @sprite-creation/mini-derek for app integrations."
     }
   ]
 }

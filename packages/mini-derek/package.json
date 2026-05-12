@@ -1,0 +1,38 @@
+{
+  "name": "@sprite-creation/mini-derek",
+  "version": "0.1.0",
+  "description": "Reusable Mini Derek sprite asset and lightweight web animation runtime.",
+  "type": "module",
+  "private": true,
+  "sideEffects": [
+    "./style.css"
+  ],
+  "files": [
+    "assets/",
+    "index.d.ts",
+    "index.js",
+    "manifest.json",
+    "README.md",
+    "style.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    },
+    "./manifest": "./manifest.json",
+    "./manifest.json": "./manifest.json",
+    "./spritesheet.webp": "./assets/spritesheet.webp",
+    "./style.css": "./style.css"
+  },
+  "scripts": {
+    "check": "node --check index.js",
+    "pack:dry-run": "npm pack --dry-run"
+  },
+  "keywords": [
+    "sprite",
+    "animation",
+    "mini-derek"
+  ],
+  "license": "UNLICENSED"
+}
