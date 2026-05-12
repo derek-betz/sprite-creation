@@ -1,0 +1,24 @@
+{
+  "id": "compass",
+  "displayName": "Compass",
+  "description": "A tough roadway-alignment engineer pet that checks curves carefully and fails closed when inputs are missing.",
+  "category": "character",
+  "status": "approved",
+  "source": {
+    "kind": "hatch-pet",
+    "createdAt": "2026-05-12",
+    "runDirectory": "C:/AI/horizontal-alignment-calcs/.codex-pet-runs/compass-badass",
+    "codexPetInstall": "C:/Users/betz02340/.codex/pets/compass"
+  },
+  "files": {
+    "codexPetManifest": "codex-pet/pet.json",
+    "spritesheet": "codex-pet/spritesheet.webp",
+    "contactSheet": "qa/contact-sheet.png",
+    "validation": "qa/validation.json"
+  },
+  "package": {
+    "name": "@sprite-creation/compass",
+    "path": "packages/compass"
+  },
+  "notes": "Compass is the canonical roadway-alignment field engineer companion. Use the package for app integration instead of linking directly to this source asset folder."
+}

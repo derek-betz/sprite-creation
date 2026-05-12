@@ -1,0 +1,6 @@
+{
+  "id": "compass",
+  "displayName": "Compass",
+  "description": "A tough roadway-alignment engineer pet that checks curves carefully and fails closed when inputs are missing.",
+  "spritesheetPath": "spritesheet.webp"
+}
